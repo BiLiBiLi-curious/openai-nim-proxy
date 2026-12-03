@@ -26,7 +26,7 @@ const MODEL_MAPPING = {
   'gpt-4': 'deepseek-ai/deepseek-v4.1-flash-1017',
   'gpt-4-turbo': 'moonshotai/kimi-k3.1-pro',
   'gpt-4o': 'minimax/minimax-m4',
-  'claude-3-opus': 'deepseek-ai/deepseek-v4.1-flash',
+  'claude-3-opus': 'z-ai/glm-5.3-flash',
   'claude-3-sonnet': 'z-ai/glm-5.4',
   'gemini-pro': 'nvidia/nemotron-3-ultra-550b-a55b' 
 };
