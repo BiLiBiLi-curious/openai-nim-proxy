@@ -22,7 +22,7 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'gpt-3.5-turbo': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
+  'gpt-3.5-turbo': 'thinkingmachines/inkling-2-small',
   'gpt-4': 'deepseek-ai/deepseek-v4.1-flash-1017',
   'gpt-4-turbo': 'moonshotai/kimi-k3.1-pro',
   'gpt-4o': 'minimax/minimax-m4',
